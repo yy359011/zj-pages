@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --el-color-primary: #009B63;
+  --el-color-primary-light-3: #33AF82;
+  --el-color-primary-light-5: #66C3A1;
+  --el-color-primary-light-7: #99D7C0;
+  --el-color-primary-light-8: #B3DFCF;
+  --el-color-primary-light-9: #CCE7DE;
+  --el-color-primary-dark-2: #007C4F;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Inter', sans-serif;
+  font-size: 14px;
+  color: #333;
+  background-color: #F8FAFC;
+}
+
+.glass-effect {
+  backdrop-filter: saturate(180%) blur(20px);
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.soft-shadow {
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.08);
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
